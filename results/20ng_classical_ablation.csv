@@ -1,0 +1,4 @@
+setting,accuracy,macro_f1
+"raw text, word n-grams",0.6875,0.6733483940843951
+"preprocessed, word n-grams",0.7177905701754386,0.7056069588517425
+preprocessed + char n-grams,0.7224506578947368,0.7106502155470997
