@@ -1,0 +1,33 @@
+model,relation,length,accuracy,macro_f1,n
+E5+LogReg,in-domain,<=50 words,0.947,0.946,1802.0
+E5+LogReg,in-domain,51-150,0.969,0.969,748.0
+E5+LogReg,in-domain,151-400,0.983,0.981,605.0
+E5+LogReg,in-domain,>400,0.986,0.983,427.0
+E5+LogReg,transfer,<=50 words,0.827,0.821,3604.0
+E5+LogReg,transfer,51-150,0.851,0.836,1496.0
+E5+LogReg,transfer,151-400,0.902,0.895,1210.0
+E5+LogReg,transfer,>400,0.912,0.915,854.0
+ModernBERT,in-domain,<=50 words,0.932,0.932,1802.0
+ModernBERT,in-domain,51-150,0.971,0.97,748.0
+ModernBERT,in-domain,151-400,0.974,0.972,605.0
+ModernBERT,in-domain,>400,0.993,0.993,427.0
+ModernBERT,transfer,<=50 words,0.862,0.861,3604.0
+ModernBERT,transfer,51-150,0.829,0.818,1496.0
+ModernBERT,transfer,151-400,0.86,0.846,1210.0
+ModernBERT,transfer,>400,0.841,0.855,854.0
+TFIDF+ComplementNB,in-domain,<=50 words,0.931,0.931,1802.0
+TFIDF+ComplementNB,in-domain,51-150,0.96,0.959,748.0
+TFIDF+ComplementNB,in-domain,151-400,0.97,0.968,605.0
+TFIDF+ComplementNB,in-domain,>400,0.993,0.993,427.0
+TFIDF+ComplementNB,transfer,<=50 words,0.816,0.815,3604.0
+TFIDF+ComplementNB,transfer,51-150,0.816,0.807,1496.0
+TFIDF+ComplementNB,transfer,151-400,0.851,0.843,1210.0
+TFIDF+ComplementNB,transfer,>400,0.896,0.9,854.0
+TFIDF+LinearSVM,in-domain,<=50 words,0.926,0.925,1802.0
+TFIDF+LinearSVM,in-domain,51-150,0.955,0.954,748.0
+TFIDF+LinearSVM,in-domain,151-400,0.965,0.964,605.0
+TFIDF+LinearSVM,in-domain,>400,0.993,0.994,427.0
+TFIDF+LinearSVM,transfer,<=50 words,0.717,0.711,3604.0
+TFIDF+LinearSVM,transfer,51-150,0.75,0.723,1496.0
+TFIDF+LinearSVM,transfer,151-400,0.838,0.826,1210.0
+TFIDF+LinearSVM,transfer,>400,0.889,0.893,854.0

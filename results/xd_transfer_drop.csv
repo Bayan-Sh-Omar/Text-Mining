@@ -1,0 +1,13 @@
+model,train_on,in_domain_F1,transfer_F1 (mean),drop (points),relative drop %
+TFIDF+ComplementNB,ag_news,0.95,0.858,9.219,9.706
+TFIDF+ComplementNB,bbc,0.998,0.822,17.624,17.658
+TFIDF+ComplementNB,20ng,0.934,0.859,7.5,8.027
+TFIDF+LinearSVM,ag_news,0.946,0.843,10.259,10.846
+TFIDF+LinearSVM,bbc,0.996,0.668,32.796,32.915
+TFIDF+LinearSVM,20ng,0.927,0.861,6.672,7.194
+E5+LogReg,ag_news,0.965,0.908,5.744,5.951
+E5+LogReg,bbc,0.991,0.775,21.682,21.871
+E5+LogReg,20ng,0.948,0.929,1.915,2.019
+ModernBERT,ag_news,0.961,0.816,14.526,15.109
+ModernBERT,bbc,0.996,0.854,14.236,14.291
+ModernBERT,20ng,0.932,0.932,-0.009,-0.01
