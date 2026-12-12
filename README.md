@@ -96,9 +96,10 @@ checkpoints/                          transformer checkpoints (deleted after a s
 | Figure 2 (macro-F1 vs inference time) | 06 | `summary_<dataset>.csv` (`inference_ms_per_sample`) |
 | Figure 3 (transfer matrices) | 07 | `crossdomain_results.csv`, `figures/xd_transfer_matrices.png` |
 | Table 5 (transfer summary) | 07 | `xd_transfer_drop.csv` |
+| Figure 4 (confusion matrices, AG News → 20NG) | 07 | `crossdomain_predictions.csv`, `figures/xd_confusion_ag_news_to_20ng.png` |
 | Table 6 (in-domain / transfer / leave-one-out / hybrid) | 07 | `xd_generalisation.csv` |
 | Table 7 (macro-F1 by text length) | 07 | `xd_accuracy_by_length.csv` |
-| Figure 4 (truncation curve) | 07 | `crossdomain_truncation.csv`, `figures/xd_truncation_curve.png` |
+| Figure 5 (truncation curve) | 07 | `crossdomain_truncation.csv`, `figures/xd_truncation_curve.png` |
 
 The figures in the report were redrawn in a uniform style from these CSV files; the notebooks produce equivalent versions under `results/figures/`.
 
