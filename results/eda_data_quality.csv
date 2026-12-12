@@ -1,0 +1,4 @@
+dataset,classes,train,test,empty_texts,duplicate_train_texts,train_texts_also_in_test
+ag_news,4,120000,7600,0,0,0
+bbc,5,1225,1000,0,31,42
+20ng,20,11314,7532,515,320,304

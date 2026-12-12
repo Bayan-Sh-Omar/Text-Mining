@@ -1,0 +1,7 @@
+tokenizer,dataset,median,p95,p99,% truncated @128,% truncated @256,% truncated @512,% truncated @1024
+DeBERTa-v3,ag_news,47.0,69.0,88.0,0.1,0.0,0.0,0.0
+DeBERTa-v3,bbc,395.0,836.9,1137.2,99.9,85.1,31.2,1.5
+DeBERTa-v3,20ng,123.0,764.5,2973.3,48.2,22.8,8.6,3.3
+ModernBERT,ag_news,51.0,74.0,93.0,0.2,0.0,0.0,0.0
+ModernBERT,bbc,421.0,894.2,1191.2,99.9,88.4,35.8,2.5
+ModernBERT,20ng,119.0,750.2,2768.2,46.5,21.8,8.4,3.3
