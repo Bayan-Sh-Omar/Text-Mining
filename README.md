@@ -63,7 +63,9 @@ Long runs save their progress to Drive: notebooks 03 and 04 resume from the last
 
 ## Outputs
 
-Everything is written to `MyDrive/TextClassificationProject/`:
+**The `results/` folder of this repository contains the outputs of the reported runs**, including results that are not shown in the report: confusion matrices, per-class precision / recall / F1, ROC and PR curves, training curves and the preprocessing ablation. The `cache/` and `checkpoints/` folders are not included because of their size; they are recreated automatically when the notebooks run.
+
+When the notebooks run, everything is written to `MyDrive/TextClassificationProject/`:
 
 ```
 results/
